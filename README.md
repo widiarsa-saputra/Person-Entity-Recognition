@@ -1,2 +1,2 @@
-# Skill-Entity-Detection
-Named Entity Recognition Focusing on Skills Entities
+# Person-Entity-Detection
+Named Entity Recognition Focusing on Person Entities
