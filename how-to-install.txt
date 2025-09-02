@@ -1,0 +1,5 @@
+link app -> https://drive.google.com/drive/folders/19yJb1VcQqMSEq22ymoPwB7q1irakxOS4?usp=drive_link
+
+
+1. jalankan command ini pada folder app "pip install -r requirements.txt". (pastikan python dan pip sudah terinstall pada device)
+2. jalankan command ini pada folder app "streamlit run homepage.py"
